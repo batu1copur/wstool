@@ -1,0 +1,45 @@
+Source: Go Blog
+URL: https://go.dev/blog/
+Generated: 2026-01-21T21:36:52+03:00
+Items: 10
+------------------------------------------------------------
+1) Go’s Sweet 16
+Date: 14 November 2025
+Description: Happy Birthday, Go!
+------------------------------------------------------------
+2) The Green Tea Garbage Collector
+Date: 29 October 2025
+Description: Go 1.25 includes a new experimental garbage collector, Green Tea.
+------------------------------------------------------------
+3) Flight Recorder in Go 1.25
+Date: 26 September 2025
+Description: Go 1.25 introduces a new tool in the diagnostic toolbox, flight recording.
+------------------------------------------------------------
+4) It's survey time! How has Go has been working out for you?
+Date: 16 September 2025
+Description: Help shape the future of Go
+------------------------------------------------------------
+5) A new experimental Go API for JSON
+Date: 9 September 2025
+Description: Go 1.25 introduces experimental support for encoding/json/jsontext and encoding/json/v2 packages.
+------------------------------------------------------------
+6) Testing Time (and other asynchronicities)
+Date: 26 August 2025
+Description: A discussion of testing asynchronous code and an exploration of the `testing/synctest` package. Based on the GopherCon Europe 2025 talk with the same title.
+------------------------------------------------------------
+7) Container-aware GOMAXPROCS
+Date: 20 August 2025
+Description: New GOMAXPROCS defaults in Go 1.25 improve behavior in containers.
+------------------------------------------------------------
+8) Go 1.25 is released
+Date: 12 August 2025
+Description: Go 1.25 adds container-aware GOMAXPROCS, testing/synctest package, experimental GC, experimental encoding/json/v2, and more.
+------------------------------------------------------------
+9) The FIPS 140-3 Go Cryptographic Module
+Date: 15 July 2025
+Description: Go now has a built-in, native FIPS 140-3 compliant mode.
+------------------------------------------------------------
+10) Generic interfaces
+Date: 7 July 2025
+Description: Adding type parameters to interface types is surprisingly powerful
+------------------------------------------------------------

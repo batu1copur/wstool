@@ -1,0 +1,85 @@
+Source: Cloudflare Blog
+URL: https://blog.cloudflare.com/
+Generated: 2026-01-21T21:37:00+03:00
+Items: 20
+------------------------------------------------------------
+1) How we mitigated a vulnerability in Cloudflare’s ACME validation logic
+Date: 2026-01-19
+Description: A vulnerability was recently identified in Cloudflare’s automation of certificate validation. Here we explain the vulnerability and outline the steps we’ve taken to mitigate it. ...
+------------------------------------------------------------
+2) Astro is joining Cloudflare
+Date: 2026-01-16
+Description: The Astro Technology Company team — the creators of the Astro web framework — is joining Cloudflare. We’re doubling down on making Astro the best framework for content-driven websites, today and in the years to come....
+------------------------------------------------------------
+3) Human Native is joining Cloudflare
+Date: 2026-01-15
+Description: Cloudflare acquires Human Native, an AI data marketplace specialising in transforming content into searchable and useful data, to accelerate work building new economic models for the Internet....
+------------------------------------------------------------
+4) What came first: the CNAME or the A record?
+Date: 2026-01-14
+Description: A recent change to 1.1.1.1 accidentally altered the order of CNAME records in DNS responses, breaking resolution for some clients. This post explores the technical root cause, examines the source code of affected resolvers, and dives into the inherent ambiguities of the DNS RFCs. ...
+------------------------------------------------------------
+5) What we know about Iran’s Internet shutdown
+Date: 2026-01-13
+Description: Cloudflare Radar data shows Internet traffic from Iran has effectively dropped to zero since January 8, signaling a complete shutdown in the country and disconnection from the global Internet. ...
+------------------------------------------------------------
+6) A closer look at a BGP anomaly in Venezuela
+Date: 2026-01-06
+Description: There has been speculation about the cause of a BGP anomaly observed in Venezuela on January 2. We take a look at BGP route leaks, and dive into what the data suggests caused the anomaly in question....
+------------------------------------------------------------
+7) How Workers powers our internal maintenance scheduling pipeline
+Date: 2025-12-22
+Description: Physical data center maintenance is risky on a global network. We built a maintenance scheduler on Workers to safely plan disruptive operations, while solving scaling challenges by viewing the state of our infrastructure through a graph interface on top of multiple data sources and metrics pipelines....
+------------------------------------------------------------
+8) Code Orange: Fail Small — our resilience plan following recent incidents
+Date: 2025-12-19
+Description: We have declared “Code Orange: Fail Small” to focus everyone at Cloudflare on a set of high-priority workstreams with one simple goal: ensure that the cause of our last two global outages never happens again....
+------------------------------------------------------------
+9) Innovating to address streaming abuse — and our latest transparency report
+Date: 2025-12-19
+Description: Cloudflare's H1 2025 Transparency Report is here. We discuss our principles on content blocking and our innovative approach to combating unauthorized streaming and copyright abuse....
+------------------------------------------------------------
+10) Announcing support for GROUP BY, SUM, and other aggregation queries in R2 SQL
+Date: 2025-12-18
+Description: Cloudflare’s R2 SQL, a distributed query engine, now supports aggregations. Explore how we built distributed GROUP BY execution, using scatter-gather and shuffling strategies to run analytics directly over your R2 Data Catalog....
+------------------------------------------------------------
+11) The 2025 Cloudflare Radar Year in Review: The rise of AI, post-quantum, and record-breaking DDoS attacks
+Date: 2025-12-15
+Description: We present our 6th annual review of Internet trends and patterns observed across the globe, revealing the disruptions, advances and metrics that defined 2025. ...
+------------------------------------------------------------
+12) ChatGPT's rivals, Kwai's quiet rise: the top Internet services of 2025
+Date: 2025-12-15
+Description: AI competition intensified in 2025 as ChatGPT gained strong challengers. Instagram climbed, X declined, and platforms like Shopee, Temu, and Kwai reshaped global Internet usage. Our 2025 DNS data shows how Internet patterns evolved....
+------------------------------------------------------------
+13) React2Shell and related RSC vulnerabilities threat brief: early exploitation activity and threat actor techniques
+Date: 2025-12-11
+Description: Early activity indicates that threat actors quickly integrated this vulnerability into their scanning and reconnaissance routines and targeted critical infrastructure including nuclear fuel, uranium and rare earth elements. We outline the tactics they appear to be using and how Cloudflare is protecting customers. ...
+------------------------------------------------------------
+14) Shifting left at enterprise scale: how we manage Cloudflare with Infrastructure as Code
+Date: 2025-12-09
+Description: Cloudflare has shifted to Infrastructure as Code and policy enforcement to manage internal Cloudflare accounts. This new architecture uses Terraform, custom tooling, and Open Policy Agent to enforce security baselines and increase engineering velocity....
+------------------------------------------------------------
+15) Python Workers redux: fast cold starts, packages, and a uv-first workflow
+Date: 2025-12-08
+Description: Recent advancements in Cloudflare Python Workers means fast cold starts, comprehensive package support, and a great developer experience. We explain how they were achieved and show how Python can be used to build serverless applications on Cloudflare....
+------------------------------------------------------------
+16) Cloudflare outage on December 5, 2025
+Date: 2025-12-05
+Description: Cloudflare experienced a significant traffic outage on December 5, 2025, starting approximately at 8:47 UTC. The incident lasted approximately 25 minutes before resolution. We are sorry for the impact that it caused to our customers and the Internet. The incident was not caused by an attack and was due to configuration changes being applied to attempt to mitigate a recent industry-wide vulnerability impacting React Server Components....
+------------------------------------------------------------
+17) Cloudflare WAF proactively protects against React vulnerability
+Date: 2025-12-03
+Description: Cloudflare offers protection against a new high profile vulnerability for React Server Components: CVE-2025-55182. All WAF customers are automatically protected as long as the WAF is deployed....
+------------------------------------------------------------
+18) Cloudflare's 2025 Q3 DDoS threat report -- including Aisuru, the apex of botnets
+Date: 2025-12-03
+Description: Welcome to the 23rd edition of Cloudflare’s Quarterly DDoS Threat Report. This report offers a comprehensive analysis of the evolving threat landscape of Distributed Denial of Service (DDoS) attacks based on data from the Cloudflare network. In this edition, we focus on the third quarter of 2025....
+------------------------------------------------------------
+19) Why Replicate is joining Cloudflare
+Date: 2025-12-01
+Description: Today, we’re excited to announce that Replicate is officially part of Cloudflare. We wanted to share a bit about our journey and why we made this decision. ...
+------------------------------------------------------------
+20) Partnering with Black Forest Labs to bring FLUX.2 [dev] to Workers AI
+Date: 2025-11-25
+Description: FLUX.2 [dev] by Black Forest Labs is now on Workers AI! This advanced open-weight image model offers superior photorealism, multi-reference inputs, and granular control with JSON prompting....
+------------------------------------------------------------
