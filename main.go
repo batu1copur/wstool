@@ -47,7 +47,7 @@ func main() {
 		secim, _ := reader.ReadString('\n')
 		secim = strings.TrimSpace(secim)
 
-		if secim == "-1" || secim == "1" {
+		if secim == "1" {
 			fmt.Println("\nThe Hacker News'den veriler çekiliyor...")
 
 			resp, err := http.Get("https://thehackernews.com/")
@@ -111,7 +111,7 @@ func main() {
 			dosya.Close()
 			fmt.Printf("Basarili! %d haber %s dosyasina kaydedildi.\n", count, dosyaAdi)
 
-		} else if secim == "-2" || secim == "2" {
+		} else if secim == "2" {
 			fmt.Println("\nGo Blog'dan veriler cekiliyor...")
 
 			resp, err := http.Get("https://go.dev/blog/")
@@ -170,7 +170,7 @@ func main() {
 			f.Close()
 			fmt.Printf("Tamamlandi! %d yazi kaydedildi -> %s\n", sayi, dosyaIsmi)
 
-		} else if secim == "-3" || secim == "3" {
+		} else if secim == "3" {
 			fmt.Println("\nCloudflare Blog veri cekiliyor...")
 
 			client := &http.Client{}
@@ -240,7 +240,7 @@ func main() {
 			file.Close()
 			fmt.Printf("TAMAM! Toplam %d makale bulundu ve %s'e yazildi\n", toplam, fileName)
 
-		} else if secim == "-4" || secim == "4" {
+		} else if secim == "4" {
 			fmt.Println("\nProgram kapatiliyor...")
 			fmt.Println("Gorusmek uzere!")
 			break
